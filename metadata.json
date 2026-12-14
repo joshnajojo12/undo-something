@@ -1,0 +1,6 @@
+{
+  "name": "UNDO HISTORY — Taj Mahal Restoration Mission",
+  "description": "Playable third-person 3D architectural restoration game set in the Taj Mahal and Charbagh gardens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
